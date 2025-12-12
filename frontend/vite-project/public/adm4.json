@@ -1,0 +1,29 @@
+[
+  { "adm4": "31.71.01.1001", "lat": -6.176384, "lon": 106.826707, "keterangan": "Gambir - Jakarta Pusat" },
+  { "adm4": "31.71.03.1001", "lat": -6.208763, "lon": 106.845599, "keterangan": "Gunung Sahari - Jakarta Pusat" },
+  { "adm4": "32.09.11.2001", "lat": -6.917464, "lon": 107.619125, "keterangan": "Coblong - Bandung" },
+  { "adm4": "33.74.01.1001", "lat": -7.797068, "lon": 110.370529, "keterangan": "Yogyakarta" },
+  { "adm4": "35.73.03.1001", "lat": -7.257472, "lon": 112.752090, "keterangan": "Surabaya" },
+
+  { "adm4": "12.71.01.1001", "lat": 3.597031, "lon": 98.678513, "keterangan": "Medan" },
+  { "adm4": "13.71.01.1001", "lat": -0.947083, "lon": 100.417183, "keterangan": "Padang" },
+  { "adm4": "16.71.01.1001", "lat": -2.976074, "lon": 104.775430, "keterangan": "Palembang" },
+
+  { "adm4": "18.09.01.1001", "lat": -5.429606, "lon": 105.261513, "keterangan": "Bandar Lampung" },
+  { "adm4": "21.71.01.1001", "lat": 1.045626, "lon": 104.030453, "keterangan": "Batam" },
+
+  { "adm4": "51.71.01.1001", "lat": -8.650000, "lon": 115.216667, "keterangan": "Denpasar" },
+  { "adm4": "52.01.01.1001", "lat": -8.583333, "lon": 116.116669, "keterangan": "Mataram" },
+
+  { "adm4": "61.71.01.1001", "lat": -0.028283, "lon": 109.342506, "keterangan": "Pontianak" },
+  { "adm4": "64.71.01.1001", "lat": -0.502129, "lon": 117.153709, "keterangan": "Samarinda" },
+
+  { "adm4": "71.71.01.1001", "lat": 1.474830, "lon": 124.842079, "keterangan": "Manado" },
+  { "adm4": "73.71.01.1001", "lat": -5.135399, "lon": 119.423790, "keterangan": "Makassar" },
+  { "adm4": "74.71.01.1001", "lat": -3.998459, "lon": 122.512985, "keterangan": "Kendari" },
+
+  { "adm4": "81.71.01.1001", "lat": -3.654703, "lon": 128.190765, "keterangan": "Ambon" },
+  { "adm4": "82.71.01.1001", "lat": -0.789275, "lon": 119.870697, "keterangan": "Ternate" },
+
+  { "adm4": "91.71.01.1001", "lat": -2.533710, "lon": 140.718132, "keterangan": "Jayapura" }
+]

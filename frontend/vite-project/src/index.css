@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Wrapper konten utama */
+.content-wrapper {
+  padding-top: 70px; 
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 40px;
+}
+
+.main-area {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+
+.chart-legend-center {
+  display: flex !important;
+  justify-content: center !important;
+  flex-wrap: nowrap !important; 
+  gap: 30px !important;
+}
